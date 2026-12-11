@@ -64,7 +64,7 @@ const ProjectModal = ({ project, onClose }) => {
               touchX.current = null;
             }}
           >
-            <div className={`relative w-full ${total ? "h-[34vh] sm:h-[48vh] lg:h-[52vh]" : "h-[26vh] sm:h-[34vh]"}`}>
+            <div className={`relative w-full ${total || project.services ? "h-[34vh] sm:h-[48vh] lg:h-[52vh]" : "h-[26vh] sm:h-[34vh]"}`}>
               {total === 0 && <ProjectCover project={project} size="lg" />}
               {project.images.map((src, i) => (
                 <img
@@ -139,6 +139,19 @@ const ProjectModal = ({ project, onClose }) => {
                   </li>
                 ))}
               </ul>
+              {project.services?.length > 0 && (
+                <div className="mt-6">
+                  <p className="label-mono mb-3">Servicios · {project.services.length}</p>
+                  <ul className="grid gap-2 sm:grid-cols-2">
+                    {project.services.map((s) => (
+                      <li key={s.name} className="rounded-xl border border-ink-600 bg-ink-800/60 px-3 py-2.5">
+                        <p className="font-mono text-xs text-paper">{s.name}</p>
+                        <p className="mt-0.5 text-xs leading-snug text-muted">{s.desc}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
             <div className="space-y-6">
               <div>

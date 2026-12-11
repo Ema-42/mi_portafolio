@@ -5,7 +5,7 @@ import {
   SiPython, SiDjango, SiFastapi, SiNodedotjs, SiExpress, SiSocketdotio, SiUbuntu, SiVercel,
   SiNetlify, SiGit, SiGithub, SiJira, SiTrello, SiPostman, SiElectron, SiDotnet, SiOpenjdk,
   SiGnubash, SiWhatsapp, SiHtml5, SiCss3, SiJsonwebtokens, SiPowerbi, SiVite, SiGoogle, SiMeta,
-  SiKubernetes, SiHelm, SiGooglecloud, SiFirebase,
+  SiKubernetes, SiHelm, SiGooglecloud, SiFirebase, SiNatsdotio, SiSwagger,
 } from "react-icons/si";
 import { TbBrandCSharp, TbSql, TbVectorBezier2, TbRobot, TbPlugConnected, TbTopologyStar3, TbApi, TbBrandWhatsapp, TbDatabaseSearch, TbMessage2Bolt } from "react-icons/tb";
 import { LuWorkflow, LuBrainCircuit, LuDatabase, LuRefreshCw, LuGitBranch } from "react-icons/lu";
@@ -87,6 +87,8 @@ export const techIcons = {
   "Agentes de IA": [TbRobot, "#FF8A63"],
   MCP: [TbPlugConnected, "#FF8A63"],
   Microservicios: [TbTopologyStar3, "#FF8A63"],
+  NATS: [SiNatsdotio, "#27AAE1"],
+  Swagger: [SiSwagger, "#85EA2D"],
   "APIs REST": [TbApi, "#FF8A63"],
   SSE: [LuRefreshCw, "#9CA1AC"],
   "Git Flow": [LuGitBranch, "#F05032"],
@@ -100,7 +102,7 @@ export const stackGroups = [
     key: "backend",
     title: "Backend",
     note: "Donde paso la mayor parte del día.",
-    items: ["NestJS", "Node.js", "Express", "Prisma", "APIs REST", "Microservicios", "JWT", "WebSockets", "SSE", "Laravel", "Django", "FastAPI"],
+    items: ["NestJS", "Node.js", "Express", "Prisma", "APIs REST", "Microservicios", "NATS", "JWT", "WebSockets", "SSE", "Laravel", "Django", "FastAPI"],
     wide: true,
   },
   {

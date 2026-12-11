@@ -53,7 +53,7 @@ import pasaloTexto from "../assets/portafolio/pasalo-texto.webp";
 import pasaloCodigo from "../assets/portafolio/pasalo-codigo.webp";
 import pasaloClaro from "../assets/portafolio/pasalo-claro.webp";
 import pasaloMovil from "../assets/portafolio/pasalo-movil.webp";
-import { LuBookOpen, LuCalendarClock, LuGamepad2, LuInbox, LuMessagesSquare, LuShare2 } from "react-icons/lu";
+import { LuBookOpen, LuCalendarClock, LuGamepad2, LuInbox, LuMessagesSquare, LuNetwork, LuShare2 } from "react-icons/lu";
 
 export const categories = [
   { key: "all", label: "Todos" },
@@ -219,6 +219,39 @@ export const projects = [
       "El clásico Tutti Frutti para jugar con amigos en tiempo real: salas, rondas de escritura, validación de respuestas entre jugadores y tabla de resultados.",
     highlights: ["Salas en tiempo real", "Validación entre jugadores", "Resultados por ronda"],
     stack: ["Next.js", "TypeScript", "Socket.IO", "Tailwind CSS"],
+    images: [],
+    web: null,
+    repo: null,
+    repoPrivate: true,
+  },
+  {
+    id: "rrhh",
+    featured: true,
+    name: "Sistema de RRHH",
+    tagline: "Arquitectura de microservicios para recursos humanos",
+    category: "backend",
+    icon: LuNetwork,
+    tint: "#27AAE1",
+    summary:
+      "Backend de gestión de personal construido como microservicios: un API Gateway recibe las peticiones, valida el JWT y las enruta por NATS a 8 servicios NestJS independientes, cada uno con su propio modelo en Prisma. Cubre personas, contratos, cargos, estructura organizativa por gestión, documentación, archivos y reportes, licencias y vacaciones.",
+    highlights: [
+      "API Gateway + 8 microservicios comunicados por NATS",
+      "Autenticación JWT, roles y permisos centralizados",
+      "Reportes en PDF y Excel; correos con plantillas",
+      "Orquestado con Docker Compose; imágenes de producción por servicio",
+    ],
+    services: [
+      { name: "api-gateway", desc: "Punto de entrada: enrutamiento, JWT y roles" },
+      { name: "auth-service", desc: "Usuarios, roles, permisos y recuperación por correo" },
+      { name: "personas-service", desc: "Datos de cada funcionario" },
+      { name: "contratos-service", desc: "Contratos y sus procesos" },
+      { name: "items-service", desc: "Cargos (ítems) de la institución" },
+      { name: "estructura-service", desc: "Organigrama versionado por gestión" },
+      { name: "catalogos-service", desc: "Catálogos, tipos, ubicaciones y categorías" },
+      { name: "documentacion-service", desc: "Documentación presentada por persona" },
+      { name: "archivos-service", desc: "Documentos, fotos y reportes PDF/Excel" },
+    ],
+    stack: ["NestJS", "TypeScript", "Microservicios", "NATS", "Prisma", "PostgreSQL", "JWT", "Swagger", "Docker Compose"],
     images: [],
     web: null,
     repo: null,
