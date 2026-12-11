@@ -1,26 +1,39 @@
-import About from "./components/About/About";
-import Contact from "./components/Contact/Contact";
-import Footer from "./components/Footer/Footer";
-import Home from "./components/Home/Home";
-import Navbar from "./components/Navbar/Navbar";
-import Portfolio from "./components/Porfolio/Portfolio";
-import Skills from "./components/Skills/Skills";
-import SocialLinks from "./components/Social/SocialLinks";
-import TimeLineEducation from "./components/TimeLineEducation/TimeLineEducation";
+import About from "./components/About";
+import BackgroundFX from "./components/BackgroundFX";
+import Contact from "./components/Contact";
+import Education from "./components/Education";
+import Experience from "./components/Experience";
+import Footer from "./components/Footer";
+import Hero from "./components/Hero";
+import Navbar from "./components/Navbar";
+import Projects from "./components/Projects";
+import Stack from "./components/Stack";
+import { useRevealOnScroll } from "./hooks/useReveal";
 
 function App() {
+  useRevealOnScroll();
+
   return (
-    <div className="selection:bg-violet-500 selection:text-black text-white">
-      <Navbar></Navbar>
-      <Home />
-      <About />
-      <TimeLineEducation/>
-      <Portfolio />
-      <Skills />
-      <Contact />
-      <SocialLinks></SocialLinks>
-      <Footer/>
-    </div>
+    <>
+      <a
+        href="#sobre-mi"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-ink-950"
+      >
+        Saltar al contenido
+      </a>
+      <BackgroundFX />
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Stack />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
 
